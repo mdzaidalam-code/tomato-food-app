@@ -1,0 +1,40 @@
+.place-order{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 80px;
+  gap: 50px;
+}
+
+.place-order-left{
+  width: 100%;
+  max-width: max(35%,500px);
+}
+
+.place-order-left .title{
+  margin-bottom: 30px;
+  font-size: max(2.3vw,20px);
+  font-weight: 700;
+}
+
+.multi-fields{
+  display: flex;
+  gap: 7px;
+}
+.place-order-left input{
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+  border: 1px solid rgb(175, 175, 175);
+  border-radius: 4px;
+  outline-color: tomato;
+}
+
+.place-order-right{
+  width: 100%;
+  max-width: 450px;
+}
+
+.place-order-right button{
+  margin-top: 30px;
+}

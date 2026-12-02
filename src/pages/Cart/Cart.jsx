@@ -2,9 +2,11 @@ import React, { useContext } from 'react'
 import './Cart.css'
 import { food_list } from '../../assets/frontend_assets/assets'
 import { StoreContext } from '../../Context/StoreContext'
+import { useNavigate } from 'react-router-dom'
 
 function Cart() {
 
+  const navigate = useNavigate();
   const {cartItems,food_list,removeFromCart,calculateTotal} = useContext(StoreContext)
 
   return (
@@ -64,7 +66,7 @@ function Cart() {
               <b>${calculateTotal()>0 ? calculateTotal() + 2 : 0}</b>
           </div>
           </div>
-          <button>
+          <button onClick={()=>navigate('/order')}>
           PROCEED TO CHECKOUT
         </button>
         </div>
