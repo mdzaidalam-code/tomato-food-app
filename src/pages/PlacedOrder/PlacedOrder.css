@@ -38,3 +38,16 @@
 .place-order-right button{
   margin-top: 30px;
 }
+
+@media(max-width : 750px){
+  .place-order{
+    flex-direction: column;
+    align-items: start;
+  }
+  .place-order-right{
+    max-width: 100%;
+  } 
+  .place-order-left{
+    max-width: 100%;
+  } 
+}
